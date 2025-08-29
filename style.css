@@ -1,0 +1,318 @@
+/* Estilos gerais do site */
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #0b0c1d;
+  color: #ffffff;
+  padding-top: 55px; /* Espaço para o menu fixo */
+}
+
+/* Navbar */
+.navbar {
+  background-color:transparent;
+  height: 55px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+.navbar-brand {
+  font-family: 'Creepster', cursive;
+  font-size: 1.5rem;
+  color: #ffffff !important;
+  text-shadow: 1px 1px 2px #3b3f77;
+}
+
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  text-transform: uppercase;
+  position: relative;
+  transition: color 0.3s ease;
+  padding: 1rem 1.2rem;
+}
+
+/* Efeito de hover "costurado" com animação */
+.navbar-nav .nav-link::after {
+  content: '';
+  display: block;
+  position: absolute;
+  bottom: 0.5rem;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: #6a0dad;
+  transition: width 0.3s ease, left 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #fdd835 !important;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 80%;
+  left: 10%;
+  background: #fdd835;
+}
+
+
+
+.navbar-collapse {
+  background-color: transparent;
+  padding: 1rem;
+}
+
+.navbar-collapse .nav-link:hover {
+  box-shadow: 0 0 10px 5px #6a0dad;
+  border-radius: 5px;
+}
+
+/* Banner Principal */
+.banner-principal {
+  background-image: linear-gradient(rgba(13, 27, 42, 0.7), rgba(13, 27, 42, 0.7)), url('./img/bannercora2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: calc(100vh - 55px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-bottom: 2px solid #3b3f77;
+}
+
+.banner-principal h1 {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.banner-principal p {
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+.banner-image {
+  max-width: 150px;
+  height: auto;
+  margin-left: auto;
+  display: block;
+}
+
+@media (max-width: 576px) {
+  .banner-image {
+    display: none;
+  }
+}
+
+/* Banner de Páginas Internas */
+.banner-page {
+  background-color: #0b0c1d;
+  border-bottom: 2px solid #3b3f77;
+}
+
+/* Seção Quem Somos */
+.quem-somos {
+  background-color: #1a1b32;
+  border-top: 1px solid #3b3f77;
+}
+
+.quem-somos h2 {
+  font-family: 'Creepster', cursive;
+  font-size: 2.5rem;
+  text-shadow: 1px 1px 2px #3b3f77;
+}
+
+/* Estilos para Cards */
+.card {
+  background-color: #1a1b32;
+  border: 1px solid #3b3f77;
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+.card-title {
+  color: #fdd835;
+}
+
+.btn-primary {
+  background-color: #6a0dad;
+  border-color: #4b0082;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #fdd835;
+  border-color: #fdd835;
+  color: #0b0c1d;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+
+/* Sessões de Conteúdo */
+.bg-dark {
+  background-color: #0b0c1d !important;
+}
+
+.bg-black {
+  background-color: #0b0c1d !important;
+}
+
+.bg-dark-secondary {
+  background-color: #0b0c1d !important;
+}
+
+/* Seção de Contato */
+.contato {
+  background-color: #0b0c1d;
+  border-top: 1px solid #3b3f77;
+}
+
+.contato-form .form-control {
+  background-color: #0b0c1d;
+  border: 1px solid #3b3f77;
+  color: #ffffff;
+}
+
+.contato-form .form-control:focus {
+  background-color: #0b0c1d;
+  border-color: #6a0dad;
+  box-shadow: 0 0 0 0.2rem rgba(106, 13, 173, 0.25);
+  color: #ffffff;
+}
+
+/* Sidebar de Anúncios */
+.sidebar {
+  background-color: #1a1b32;
+  padding: 1.5rem;
+  border: 1px solid #3b3f77;
+  border-radius: 5px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  margin-top: 2rem;
+}
+
+.ad-block img {
+  border: 1px solid #4b0082;
+  border-radius: 5px;
+}
+
+@media (min-width: 768px) {
+  .sidebar {
+    margin-top: 0;
+  }
+}
+
+/* Rodapé */
+.site-footer {
+  background-color: #1a1b32;
+}
+
+.site-footer a:hover {
+  color: #fdd835 !important;
+  text-decoration: none;
+}
+
+.footer-divider {
+  border-top: 1px solid #3b3f77;
+}
+
+.social-media a {
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.social-media a:hover {
+  color: #fdd835 !important;
+}
+
+/* Assinatura */
+.site-signature {
+  background-color: #4b0082;
+}
+
+/* Banner de Cookies */
+.cookie-banner {
+  background-color: #1a1b32;
+  border-top: 1px solid #3b3f77;
+  display: none;
+  z-index: 1050;
+}
+
+
+
+/* Estilos para a página de contato (fornecidos pelo usuário) */
+        .contact-page-bg {
+            /* Usando uma URL de imagem de fundo placeholder, já que não temos o arquivo local */
+            background-image: url('./img/bannercontato.jpg');
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .contact-page-bg .container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .contact-form-card {
+            background-color: rgba(0, 0, 0, 0.7); /* Fundo semi-transparente para o formulário */
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
+            color: white;
+            /* Corrigido a largura para ser mais responsiva */
+            max-width: 800px; 
+            width: 300%; 
+        }
+
+        .contact-form-card h2 {
+            /* Fontes personalizadas precisam ser carregadas separadamente, usando a fonte padrão como fallback */
+            font-family: 'Creepster', cursive, sans-serif;
+            color: #fff;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+            text-align: center;
+        }
+
+        .contact-form-card .form-control {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #fff;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            width: 100%;
+            margin-bottom: 1rem;
+        }
+
+        .contact-form-card .form-control::placeholder {
+            color: #ccc;
+        }
+
+        .contact-form-card .btn-primary {
+            background-color: #4a235a;
+            border-color: #4a235a;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 0.5rem;
+            width: 100%;
+            font-weight: 700;
+            transition: background-color 0.3s;
+        }
+
+        .contact-form-card .btn-primary:hover {
+            background-color: #5d346e;
+        }
